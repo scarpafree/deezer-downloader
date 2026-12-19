@@ -7,3 +7,4 @@ flask-autoindex
 giphypop
 waitress
 requests[socks]
+deezer-downloader
