@@ -1,0 +1,9 @@
+flask
+python-mpd2
+yt-dlp
+pycryptodome
+jinja2
+flask-autoindex
+giphypop
+waitress
+requests[socks]
